@@ -18,8 +18,8 @@ For registering a user, the client library delivers the token id of the client. 
 
 Register Message:
 
-|---------|--------------------------------------|
 | idtoken | the id token of the user to register |
+|---------|--------------------------------------|
 
 Register Response:
 
