@@ -5,7 +5,7 @@ include ':app', ':talosmodule'
 project(':talosmodule').projectDir=new File(rootProject.projectDir, '/TalosModuleApp/talosmodule')
 ```
 
-Additionally, the following lines of code must be added to the dependencies section in the [build.gradle] file of your project.
+Additionally, the following lines of code must be added to the dependencies section in the `build.gradle` file of your project.
 
 ``` bash
 compile project(':talosmodule')
