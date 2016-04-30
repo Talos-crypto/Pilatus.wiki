@@ -1,6 +1,3 @@
-Android Library
----------------
-
 Normally, Android applications are developed with AndroidStudio provided by Google, therefore, we provide a short Tutorial on how to integrate and interact with our client library. Our Android client library is shipped as an Android module, which can be easily included in projects. The IDE uses Gradle for building projects. To include the module, navigate to `settings.gradle` file of your project and add the following lines.
 
 ``` bash
