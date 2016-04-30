@@ -34,4 +34,4 @@ The Developer Tool’s input language is defined by the following grammar (using
     ident : ID;
     encSys : ID;
     ID : [a-zA-Z] [a-zA-Z0-9]* ;
-    STRING: '"' .* '"' // simplified. Uses "" as esca
+    STRING: '"' .* '"' // simplified. Uses "" as escape sequence for " 
