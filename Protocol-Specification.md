@@ -69,26 +69,19 @@ mOPE Work Response:
 
 mOPE Client Work-Done Request:
 
-| msgID |  the mOPE message id, identifies the type of message |
-|--------|-------------------------------------------------------------------|
-|detValue | the value, which should be compared to by the client |
-|compareTo | an array of values, which the client should compare to *detValue* |
-|sessionID | the session id that identifies the current mOPE interaction |
-|detHash | the salt for deriving the key of the corresponding column |
-
-mOPE Result Response:
-
 | msgID | the mOPE message id, identifies the type of message |
-|-------|-----------------------------------------------------------------|
+|-------|-------------------------------------------------------------------|
 | index | the index of the path that should be taken by the cloud |
 | isEq | true if the value and the value at the index are equal, else false |
 | sessionID | the session id that identifies the current mOPE interaction |
 
-Error Response:
+mOPE Result Response:
+
 | msgID | the mOPE message id, identifies the type of message |
 |-------|-----------------------------------------------------|
-| res | the result encoded as *Result Response Message* |
+| res   | the result encoded as *Result Response Message*     |
 
-<span> |l|l| </span>
-msgID & the mOPE message id, identifies the type of message
-res & the error encoded as *Result Response Message*
+Error Response:
+| msgID | the mOPE message id, identifies the type of message  |
+|-------|------------------------------------------------------|
+| res   |  the error encoded as *Result Response Message*      |
