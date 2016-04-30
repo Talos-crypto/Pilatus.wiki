@@ -1,1 +1,1 @@
-Copyright &copy; 2016, Institute for Pervasive Computing, ETH Zurich.
+Copyright &copy; 2016, [Institute for Pervasive Computing](http://www.pc.inf.ethz.ch/), [ETH Zurich](https://www.ethz.ch/).
