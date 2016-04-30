@@ -16,7 +16,7 @@ In the following Subsections, we describe the JSON messages for each resource in
 
 For registering a user, the client library delivers the token id of the client. If the token is valid and the registration process was successful, the cloud responds with a *success* message, else with an *error* (see Figure \[fig:regmsg\]). If the user is already registered, the cloud still responds with a *success* message.
 
-|         Register Message                       |
+|         Register Message                      ||
 |---------|--------------------------------------|
 | idtoken | the id token of the user to register |
 
