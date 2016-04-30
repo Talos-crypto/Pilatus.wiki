@@ -82,6 +82,9 @@ mOPE Result Response:
 | res   | the result encoded as *Result Response Message*     |
 
 Error Response:
+
 | msgID | the mOPE message id, identifies the type of message  |
 |-------|------------------------------------------------------|
 | res   |  the error encoded as *Result Response Message*      |
+
+
