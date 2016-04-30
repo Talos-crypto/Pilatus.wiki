@@ -37,7 +37,7 @@ unzip glassfish-4.1.1.zip
 rm -r glassfish-4.1.1.zip
 ```
 
-We provide a predefined configuration file (folder: defaultserver), which must be copied to the [/glassfish4/glassfish/domains/domain1/config](/glassfish4/glassfish/domains/domain1/config) directory Additionally, we need to copy the web application properties [/TalosWebService/talos.properties](/TalosWebService/talos.properties) and the JDBC driver [/defaultserver/mysql-connector-java-5.1.34-bin.jar](/defaultserver/mysql-connector-java-5.1.34-bin.jar). After theses steps, the GlassFish server is configured for our cloud application.
+We provide a predefined configuration file (folder: defaultserver), which must be copied to the `/glassfish4/glassfish/domains/domain1/config directory`. Additionally, we need to copy the web application properties `/TalosWebService/talos.properties` and the JDBC driver `/defaultserver/mysql-connector-java-5.1.34-bin.jar`. After theses steps, the GlassFish server is configured for our cloud application.
 
 ``` bash
 
