@@ -48,30 +48,46 @@ Result Response Message:
 
 ### mOPE Command Resource
 
-Since mOPE requests involve multiple client interactions, the cloud encodes the interaction state as a state machine. Each state machine has a unique *session* id for identifying the client/server session. If the cloud is in the tree traversal state, it responds with a *mOPE Work Response* message containing the ciphertexts of the current node and the value that the client should compare them to. After the client has compared the values, the client responds with a *mOPE Client Work-Done Request* that indicates which path to take in the tree (see Figure \[fig:mopemsgs\]). After all tree traversals are processed, the cloud answers with the final result from the database query and encodes it similarly to a non-mOPE command.
+Since mOPE requests involve multiple client interactions, the cloud encodes the interaction state as a state machine. Each state machine has a unique *session* id for identifying the client/server session. If the cloud is in the tree traversal state, it responds with a *mOPE Work Response* message containing the ciphertexts of the current node and the value that the client should compare them to. After the client has compared the values, the client responds with a *mOPE Client Work-Done Request* that indicates which path to take in the tree. After all tree traversals are processed, the cloud answers with the final result from the database query and encodes it similarly to a non-mOPE command.
 
-<span> |l|l| </span>
-idtoken & the id token for authentication
-command & a command object
-command.cmd & the name of the command
-command.args & an array of arguments for the command
+mOPE Request Message:
 
-<span> |l|l| </span>
-msgID & the mOPE message id, identifies the type of message
-detValue & the value, which should be compared to by the client
-compareTo & an array of values, which the client should compare to *detValue*
-sessionID & the session id that identifies the current mOPE interaction
-detHash & the salt for deriving the key of the corresponding column
+| idtoken      | the id token for authentication       |
+|--------------|---------------------------------------|
+| command      | a command object                      |
+| command.cmd  | the name of the command               |
+| command.args | an array of arguments for the command |
 
-<span> |l|l| </span>
-msgID & the mOPE message id, identifies the type of message
-index & the index of the path that should be taken by the cloud
-isEq & true if the value and the value at the index are equal, else false
-sessionID & the session id that identifies the current mOPE interaction
+mOPE Work Response:
 
-<span> |l|l| </span>
-msgID & the mOPE message id, identifies the type of message
-res & the result encoded as *Result Response Message*
+| msgID     | the mOPE message id, identifies the type of message               |
+|-----------|-------------------------------------------------------------------|
+| detValue  | the value, which should be compared to by the client              |
+| compareTo | an array of values, which the client should compare to *detValue* |
+| sessionID | the session id that identifies the current mOPE interaction       |
+| detHash   | the salt for deriving the key of the corresponding column         |
+
+mOPE Client Work-Done Request:
+
+| msgID |  the mOPE message id, identifies the type of message |
+|--------|-------------------------------------------------------------------|
+|detValue | the value, which should be compared to by the client |
+|compareTo | an array of values, which the client should compare to *detValue* |
+|sessionID | the session id that identifies the current mOPE interaction |
+|detHash | the salt for deriving the key of the corresponding column |
+
+mOPE Result Response:
+
+| msgID | the mOPE message id, identifies the type of message |
+|-------|-----------------------------------------------------------------|
+| index | the index of the path that should be taken by the cloud |
+| isEq | true if the value and the value at the index are equal, else false |
+| sessionID | the session id that identifies the current mOPE interaction |
+
+Error Response:
+| msgID | the mOPE message id, identifies the type of message |
+|-------|-----------------------------------------------------|
+| res | the result encoded as *Result Response Message* |
 
 <span> |l|l| </span>
 msgID & the mOPE message id, identifies the type of message
