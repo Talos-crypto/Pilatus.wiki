@@ -55,7 +55,7 @@ keytool -export -keystore $CUR_KEYSTORE_PATH/keystore.jks -storepass changeit -a
 keytool -import -v -trustcacerts -alias talos -file talos.cer -storepass changeit -keystore $CUR_KEYSTORE_PATH/cacerts.jks
 ```
 
-In a final step, we deploy the cloud application. Before deploying the application, we must cofigure the database connection pool for the previously created database user. First, we run the GlassFish server, proceeded by the configuration calls. For running commands on GlassFish either the shell command [/glassfish4/bin/asadmin](/glassfish4/bin/asadmin) or the admin web interface running on <localhost:4848> can be used. Finally, we can deploy the cloud application in form of a precompiled .war file.
+In a final step, we deploy the cloud application. Before deploying the application, we must cofigure the database connection pool for the previously created database user. First, we run the GlassFish server, proceeded by the configuration calls. For running commands on GlassFish either the shell command `/glassfish4/bin/asadmin` or the admin web interface running on `localhost:4848` can be used. Finally, we can deploy the cloud application in form of a precompiled .war file.
 
 ``` bash
 GF_CMD=$LOCAL_PATH/glassfish4/bin/asadmin
@@ -75,4 +75,4 @@ For stoping/starting the GlassFish server and changing the admin password the fo
 
 -   ./asadmin –user admin change-admin-password
 
-In order to complete the installation, the developer has to edit the *googleAuthServerID* field in the [/glassfish4/glassfish/domains/domain1/config/talos.properties](/glassfish4/glassfish/domains/domain1/config/talos.properties) file. The filed is needed for authenticating the client with Google Sign-In. The key is provided by Google in the configuration (Google Developer Console). The cloud is now ready for operation. Note that also multiple applications can be supported by adding new database connection pools for each application.
+In order to complete the installation, the developer has to edit the *googleAuthServerID* field in the `/glassfish4/glassfish/domains/domain1/config/talos.properties` file. The filed is needed for authenticating the client with Google Sign-In. The key is provided by Google in the configuration (Google Developer Console). The cloud is now ready for operation. Note that also multiple applications can be supported by adding new database connection pools for each application.
