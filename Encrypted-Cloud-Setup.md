@@ -46,7 +46,7 @@ cp -f $LOCAL_PATH/defaultserver/mysql-connector-java-5.1.34-bin.jar $LOCAL_PATH/
 cp -f $LOCAL_PATH/TalosWebService/talos.properties $LOCAL_PATH/glassfish4/glassfish/domains/domain1/config
 ```
 
-To this end, we have a configured web service. Next, we create a self-signed certificate for supporting HTTPS and add it to the keystore of the GlassFish server. This can be done with the *keygen* tool provided by the JDK. We move to the [/config](/config) folder and generate a certificate. Note, in the name section the DNS entry of the sever should be added. After creating the certificate the *talos.cer* public key should be added to the mobile application such that it can validate the requests.
+To this end, we have a configured web service. Next, we create a self-signed certificate for supporting HTTPS and add it to the keystore of the GlassFish server. This can be done with the *keygen* tool provided by the JDK. We move to the `/config` folder and generate a certificate. Note, in the name section the DNS entry of the sever should be added. After creating the certificate the *talos.cer* public key should be added to the mobile application such that it can validate the requests.
 
 ``` bash
 CUR_KEYSTORE_PATH=$LOCAL_PATH/glassfish4/glassfish/domains/domain1/config
