@@ -23,9 +23,9 @@ Register Message:
 
 Register Response:
 
-|-------------------|-----------------------------|
-| result            | *success* or *error*        |
-|   msg  *If error* | the error message           |
+| result         | *success* or *error* |
+|----------------|----------------------|
+| msg *If error* | the error message    |
 
 ### Execute Command Resource
 
