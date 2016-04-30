@@ -26,7 +26,7 @@ mysql -hlocalhost -uroot -p < createUDF.sql
 sudo service mysql restart
 ```
 
-The UDF’s require the OpenSSL development package to be installed, which can be done via *apt-get*. For compilation gcc is used with the mysql flags contained in the [mysql\_config](mysql_config) file (mysql installation folder). Furthermore, we link the shared libraries from OpenSSL called *crypto* and *sll*. The resulting shared library from the compilation has to be moved to the plugin directory in the mysql installation folder. Finally, we initiate the UDF’s by running the *createUDF.sql* SQL script on the MySQL server and perform a restart.
+The UDF’s require the OpenSSL development package to be installed, which can be done via *apt-get*. For compilation gcc is used with the mysql flags contained in the `mysql_config` file (mysql installation folder). Furthermore, we link the shared libraries from OpenSSL called *crypto* and *sll*. The resulting shared library from the compilation has to be moved to the plugin directory in the mysql installation folder. Finally, we initiate the UDF’s by running the *createUDF.sql* SQL script on the MySQL server and perform a restart.
 
 After successfully installing the MySQL server, we continue with the web service installation. We use the Java EE technology for our cloud side logic. There exist several open source Java EE servers, however, we decided to use GlassFish  for running our cloud application. Since our project depends on Java, we first have to install the latest JDK with apt-get. Afterwards, we download a GlassFish distribution.
 
