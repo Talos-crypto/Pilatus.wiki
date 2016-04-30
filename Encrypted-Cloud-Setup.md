@@ -1,4 +1,4 @@
-
+> Copied from "Crypto-Sense: Extending and Optimizing the Talos Framework"
 
 In this Tutorial, we show how to set up the cloud properly on Ubuntu. For a quick setup, we provide a bash script, which installs all the required packages, compiles the UDF’s and installs the web service (/setupWSUbuntu.sh). In the following, we describe the content of this script and the performed steps in more detail.
 
